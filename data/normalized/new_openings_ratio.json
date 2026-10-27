@@ -4,8 +4,8 @@
   "sourceName": "統計ダッシュボード(総務省統計局) / 新規求人倍率(季節調整値)",
   "sourceUrl": "https://dashboard.e-stat.go.jp/api/1.0/Json/getData?IndicatorCode=0301020002000010010&Cycle=1&RegionalRank=3&TimeFrom=20150100",
   "termsUrl": "https://dashboard.e-stat.go.jp/static/terms",
-  "fetchedAt": "2026-10-20T08:17:34.020Z",
-  "rawSha256": "3257d19b95c87cb5c5a550fcebf5544e73ca2913924314b46591c080ec937455",
+  "fetchedAt": "2026-10-27T08:44:43.746Z",
+  "rawSha256": "675dfa3d0511a23f3730cde025f43e42e5f213330b01fdfdafe868ab0d9a5d59",
   "observations": [
     {
       "metric": "new_openings_ratio",
