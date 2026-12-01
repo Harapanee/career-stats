@@ -4,8 +4,8 @@
   "sourceName": "統計ダッシュボード(総務省統計局) / 新規求人倍率(季節調整値)",
   "sourceUrl": "https://dashboard.e-stat.go.jp/api/1.0/Json/getData?IndicatorCode=0301020002000010010&Cycle=1&RegionalRank=3&TimeFrom=20150100",
   "termsUrl": "https://dashboard.e-stat.go.jp/static/terms",
-  "fetchedAt": "2026-10-27T08:44:43.746Z",
-  "rawSha256": "675dfa3d0511a23f3730cde025f43e42e5f213330b01fdfdafe868ab0d9a5d59",
+  "fetchedAt": "2026-12-01T20:37:44.452Z",
+  "rawSha256": "5ce3407d9945c24e408c3d0338069c5741981e92a8afab29bb3c0b1fd064d183",
   "observations": [
     {
       "metric": "new_openings_ratio",
@@ -849,6 +849,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "01",
+      "period": "2026-09",
+      "value": 1.61
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "01",
+      "period": "2026-10",
+      "value": 1.6
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "02",
       "period": "2015-01",
       "value": 1.11
@@ -1689,6 +1701,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "02",
+      "period": "2026-09",
+      "value": 1.89
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "02",
+      "period": "2026-10",
+      "value": 1.89
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "03",
       "period": "2015-01",
       "value": 1.57
@@ -2526,6 +2550,18 @@
       "region": "03",
       "period": "2026-08",
       "value": 1.83
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "03",
+      "period": "2026-09",
+      "value": 1.99
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "03",
+      "period": "2026-10",
+      "value": 1.78
     },
     {
       "metric": "new_openings_ratio",
@@ -3369,6 +3405,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "04",
+      "period": "2026-09",
+      "value": 1.93
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "04",
+      "period": "2026-10",
+      "value": 1.96
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "05",
       "period": "2015-01",
       "value": 1.48
@@ -4206,6 +4254,18 @@
       "region": "05",
       "period": "2026-08",
       "value": 1.74
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "05",
+      "period": "2026-09",
+      "value": 1.8
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "05",
+      "period": "2026-10",
+      "value": 1.89
     },
     {
       "metric": "new_openings_ratio",
@@ -5049,6 +5109,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "06",
+      "period": "2026-09",
+      "value": 2.17
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "06",
+      "period": "2026-10",
+      "value": 2.08
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "07",
       "period": "2015-01",
       "value": 1.94
@@ -5886,6 +5958,18 @@
       "region": "07",
       "period": "2026-08",
       "value": 1.98
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "07",
+      "period": "2026-09",
+      "value": 2
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "07",
+      "period": "2026-10",
+      "value": 1.88
     },
     {
       "metric": "new_openings_ratio",
@@ -6729,6 +6813,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "08",
+      "period": "2026-09",
+      "value": 2.1
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "08",
+      "period": "2026-10",
+      "value": 2.05
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "09",
       "period": "2015-01",
       "value": 1.43
@@ -7565,6 +7661,18 @@
       "metric": "new_openings_ratio",
       "region": "09",
       "period": "2026-08",
+      "value": 1.96
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "09",
+      "period": "2026-09",
+      "value": 1.98
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "09",
+      "period": "2026-10",
       "value": 1.96
     },
     {
@@ -8409,6 +8517,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "10",
+      "period": "2026-09",
+      "value": 2.26
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "10",
+      "period": "2026-10",
+      "value": 2.11
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "11",
       "period": "2015-01",
       "value": 1.28
@@ -9245,6 +9365,18 @@
       "metric": "new_openings_ratio",
       "region": "11",
       "period": "2026-08",
+      "value": 1.7
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "11",
+      "period": "2026-09",
+      "value": 1.95
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "11",
+      "period": "2026-10",
       "value": 1.7
     },
     {
@@ -10086,6 +10218,18 @@
       "region": "12",
       "period": "2026-08",
       "value": 1.67
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "12",
+      "period": "2026-09",
+      "value": 1.82
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "12",
+      "period": "2026-10",
+      "value": 1.66
     },
     {
       "metric": "new_openings_ratio",
@@ -10929,6 +11073,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "13",
+      "period": "2026-09",
+      "value": 3.54
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "13",
+      "period": "2026-10",
+      "value": 3.35
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "14",
       "period": "2015-01",
       "value": 1.39
@@ -11766,6 +11922,18 @@
       "region": "14",
       "period": "2026-08",
       "value": 1.44
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "14",
+      "period": "2026-09",
+      "value": 1.48
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "14",
+      "period": "2026-10",
+      "value": 1.56
     },
     {
       "metric": "new_openings_ratio",
@@ -12609,6 +12777,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "15",
+      "period": "2026-09",
+      "value": 2.38
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "15",
+      "period": "2026-10",
+      "value": 2.36
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "16",
       "period": "2015-01",
       "value": 2.04
@@ -13446,6 +13626,18 @@
       "region": "16",
       "period": "2026-08",
       "value": 2.29
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "16",
+      "period": "2026-09",
+      "value": 2.36
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "16",
+      "period": "2026-10",
+      "value": 2.33
     },
     {
       "metric": "new_openings_ratio",
@@ -14289,6 +14481,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "17",
+      "period": "2026-09",
+      "value": 2.68
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "17",
+      "period": "2026-10",
+      "value": 2.99
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "18",
       "period": "2015-01",
       "value": 2.12
@@ -15126,6 +15330,18 @@
       "region": "18",
       "period": "2026-08",
       "value": 2.46
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "18",
+      "period": "2026-09",
+      "value": 2.36
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "18",
+      "period": "2026-10",
+      "value": 2.17
     },
     {
       "metric": "new_openings_ratio",
@@ -15969,6 +16185,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "19",
+      "period": "2026-09",
+      "value": 2.39
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "19",
+      "period": "2026-10",
+      "value": 2.31
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "20",
       "period": "2015-01",
       "value": 1.94
@@ -16806,6 +17034,18 @@
       "region": "20",
       "period": "2026-08",
       "value": 2.28
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "20",
+      "period": "2026-09",
+      "value": 2.34
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "20",
+      "period": "2026-10",
+      "value": 2.27
     },
     {
       "metric": "new_openings_ratio",
@@ -17649,6 +17889,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "21",
+      "period": "2026-09",
+      "value": 2.8
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "21",
+      "period": "2026-10",
+      "value": 2.5
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "22",
       "period": "2015-01",
       "value": 1.76
@@ -18486,6 +18738,18 @@
       "region": "22",
       "period": "2026-08",
       "value": 1.82
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "22",
+      "period": "2026-09",
+      "value": 2.22
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "22",
+      "period": "2026-10",
+      "value": 1.9
     },
     {
       "metric": "new_openings_ratio",
@@ -19329,6 +19593,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "23",
+      "period": "2026-09",
+      "value": 2.32
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "23",
+      "period": "2026-10",
+      "value": 2.28
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "24",
       "period": "2015-01",
       "value": 1.84
@@ -20166,6 +20442,18 @@
       "region": "24",
       "period": "2026-08",
       "value": 2.11
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "24",
+      "period": "2026-09",
+      "value": 2.08
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "24",
+      "period": "2026-10",
+      "value": 1.95
     },
     {
       "metric": "new_openings_ratio",
@@ -21009,6 +21297,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "25",
+      "period": "2026-09",
+      "value": 1.87
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "25",
+      "period": "2026-10",
+      "value": 1.72
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "26",
       "period": "2015-01",
       "value": 1.75
@@ -21846,6 +22146,18 @@
       "region": "26",
       "period": "2026-08",
       "value": 2.37
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "26",
+      "period": "2026-09",
+      "value": 2.39
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "26",
+      "period": "2026-10",
+      "value": 2.41
     },
     {
       "metric": "new_openings_ratio",
@@ -22689,6 +23001,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "27",
+      "period": "2026-09",
+      "value": 2.48
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "27",
+      "period": "2026-10",
+      "value": 2.28
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "28",
       "period": "2015-01",
       "value": 1.47
@@ -23525,6 +23849,18 @@
       "metric": "new_openings_ratio",
       "region": "28",
       "period": "2026-08",
+      "value": 1.66
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "28",
+      "period": "2026-09",
+      "value": 1.67
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "28",
+      "period": "2026-10",
       "value": 1.66
     },
     {
@@ -24369,6 +24705,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "29",
+      "period": "2026-09",
+      "value": 2.11
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "29",
+      "period": "2026-10",
+      "value": 1.96
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "30",
       "period": "2015-01",
       "value": 1.61
@@ -25206,6 +25554,18 @@
       "region": "30",
       "period": "2026-08",
       "value": 1.8
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "30",
+      "period": "2026-09",
+      "value": 1.74
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "30",
+      "period": "2026-10",
+      "value": 1.87
     },
     {
       "metric": "new_openings_ratio",
@@ -26049,6 +26409,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "31",
+      "period": "2026-09",
+      "value": 2.4
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "31",
+      "period": "2026-10",
+      "value": 2.26
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "32",
       "period": "2015-01",
       "value": 1.72
@@ -26886,6 +27258,18 @@
       "region": "32",
       "period": "2026-08",
       "value": 2.19
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "32",
+      "period": "2026-09",
+      "value": 2.96
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "32",
+      "period": "2026-10",
+      "value": 2.53
     },
     {
       "metric": "new_openings_ratio",
@@ -27729,6 +28113,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "33",
+      "period": "2026-09",
+      "value": 2.62
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "33",
+      "period": "2026-10",
+      "value": 2.21
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "34",
       "period": "2015-01",
       "value": 2.49
@@ -28566,6 +28962,18 @@
       "region": "34",
       "period": "2026-08",
       "value": 2.16
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "34",
+      "period": "2026-09",
+      "value": 2.4
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "34",
+      "period": "2026-10",
+      "value": 2.4
     },
     {
       "metric": "new_openings_ratio",
@@ -29409,6 +29817,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "35",
+      "period": "2026-09",
+      "value": 1.96
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "35",
+      "period": "2026-10",
+      "value": 2.12
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "36",
       "period": "2015-01",
       "value": 1.83
@@ -30246,6 +30666,18 @@
       "region": "36",
       "period": "2026-08",
       "value": 2.31
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "36",
+      "period": "2026-09",
+      "value": 2.25
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "36",
+      "period": "2026-10",
+      "value": 2.07
     },
     {
       "metric": "new_openings_ratio",
@@ -31089,6 +31521,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "37",
+      "period": "2026-09",
+      "value": 2.34
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "37",
+      "period": "2026-10",
+      "value": 2.38
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "38",
       "period": "2015-01",
       "value": 1.64
@@ -31926,6 +32370,18 @@
       "region": "38",
       "period": "2026-08",
       "value": 2.4
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "38",
+      "period": "2026-09",
+      "value": 2.58
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "38",
+      "period": "2026-10",
+      "value": 2.38
     },
     {
       "metric": "new_openings_ratio",
@@ -32769,6 +33225,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "39",
+      "period": "2026-09",
+      "value": 2.06
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "39",
+      "period": "2026-10",
+      "value": 2.03
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "40",
       "period": "2015-01",
       "value": 1.57
@@ -33606,6 +34074,18 @@
       "region": "40",
       "period": "2026-08",
       "value": 1.94
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "40",
+      "period": "2026-09",
+      "value": 2.05
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "40",
+      "period": "2026-10",
+      "value": 2.06
     },
     {
       "metric": "new_openings_ratio",
@@ -34449,6 +34929,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "41",
+      "period": "2026-09",
+      "value": 1.91
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "41",
+      "period": "2026-10",
+      "value": 1.65
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "42",
       "period": "2015-01",
       "value": 1.33
@@ -35289,6 +35781,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "42",
+      "period": "2026-09",
+      "value": 1.62
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "42",
+      "period": "2026-10",
+      "value": 1.55
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "43",
       "period": "2015-01",
       "value": 1.66
@@ -36125,6 +36629,18 @@
       "metric": "new_openings_ratio",
       "region": "43",
       "period": "2026-08",
+      "value": 2.07
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "43",
+      "period": "2026-09",
+      "value": 2.01
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "43",
+      "period": "2026-10",
       "value": 2.07
     },
     {
@@ -36969,6 +37485,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "44",
+      "period": "2026-09",
+      "value": 1.86
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "44",
+      "period": "2026-10",
+      "value": 1.64
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "45",
       "period": "2015-01",
       "value": 1.48
@@ -37806,6 +38334,18 @@
       "region": "45",
       "period": "2026-08",
       "value": 1.92
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "45",
+      "period": "2026-09",
+      "value": 1.76
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "45",
+      "period": "2026-10",
+      "value": 1.97
     },
     {
       "metric": "new_openings_ratio",
@@ -38649,6 +39189,18 @@
     },
     {
       "metric": "new_openings_ratio",
+      "region": "46",
+      "period": "2026-09",
+      "value": 1.84
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "46",
+      "period": "2026-10",
+      "value": 1.8
+    },
+    {
+      "metric": "new_openings_ratio",
       "region": "47",
       "period": "2015-01",
       "value": 1.21
@@ -39485,6 +40037,18 @@
       "metric": "new_openings_ratio",
       "region": "47",
       "period": "2026-08",
+      "value": 1.59
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "47",
+      "period": "2026-09",
+      "value": 1.45
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "47",
+      "period": "2026-10",
       "value": 1.59
     },
     {
@@ -40326,6 +40890,18 @@
       "region": "JP",
       "period": "2026-08",
       "value": 2.06
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "JP",
+      "period": "2026-09",
+      "value": 2.19
+    },
+    {
+      "metric": "new_openings_ratio",
+      "region": "JP",
+      "period": "2026-10",
+      "value": 2.09
     }
   ]
 }
